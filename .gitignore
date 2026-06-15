@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+target/
+dist/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local env files
+*.local
+.env

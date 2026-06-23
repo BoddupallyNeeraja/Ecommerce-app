@@ -5,7 +5,7 @@
       "destination": "https://ecommerce-app-wlk6.onrender.com/api/:path*"
     },
     {
-      "source": "/((?!api/).*)",
+      "source": "/:path*",
       "destination": "/index.html"
     }
   ]
